@@ -90,7 +90,7 @@ cabal.project.local:
 .PHONY: c
 c: treefmt c-fast
 
-.PHONY: c
+.PHONY: c-fast
 c-fast:
 	cabal build $(WIRE_CABAL_BUILD_OPTIONS) $(package) || ( make clean-hint; false )
 ifeq ($(test), 1)
