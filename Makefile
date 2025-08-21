@@ -128,7 +128,7 @@ ci:
 	@echo -en "\n\n\nplease choose between goals ci-fast and ci-safe.\n\n\n"
 
 # Compile and run services
-# Usage: make crun `OR` make crun package=galley
+# Usage: make cr `OR` make cr package=galley
 .PHONY: cr
 cr: c db-migrate
 	./dist/run-services
